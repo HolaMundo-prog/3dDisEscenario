@@ -59,7 +59,7 @@ function init() {
   scene.background = new THREE.Color(0xa0a0a0);
   scene.fog = new THREE.Fog(0xa0a0a0, 200, 800);
 
-  // ☀️ Iluminación básica
+  // ☀ Iluminación básica
   const hemiLight = new THREE.HemisphereLight(0xffffff, 0x444444, 1);
   hemiLight.position.set(0, 200, 0);
   scene.add(hemiLight);
@@ -117,7 +117,7 @@ function init() {
     sound.play();
   });
 
-  // 🧍‍♂️ Cargar personaje humano (animación inicial)
+  // 🧍‍♂ Cargar personaje humano (animación inicial)
   loader = new FBXLoader();
   loader.load('models/fbx/Walking.fbx', (group) => {
     object = group;
@@ -142,7 +142,7 @@ function init() {
   createDynamicObject('sphere', -60, 20, -40);
   createDynamicObject('box', 0, 20, 80);
 
-  // ⚙️ Render, cámara y controles
+  // ⚙ Render, cámara y controles
   renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setPixelRatio(window.devicePixelRatio);
   renderer.setSize(window.innerWidth, window.innerHeight);
@@ -271,7 +271,7 @@ function animate() {
 
 
 <footer id="footer"">
-  <p>Integrantes: <p>Ana Luisa Xochicale González - 23200909</p> <p>Alan Lugo Hernandez - 23200859</p></p>
+  <p>Integrantes: <p>Ana Luisa Xochicale González - 23200909</p> <p>Alan Lugo Hernandez - 23200859</p> <p>Ángel Giovanni Budar Solano 24200293</p></p>
 </footer>
 	</body>
 </html>
